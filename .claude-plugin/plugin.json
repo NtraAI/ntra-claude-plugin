@@ -1,0 +1,13 @@
+{
+  "name": "ntra",
+  "displayName": "nTra",
+  "version": "1.0.0",
+  "description": "See your nTra projects, tasks and designs, ask your project's knowledge base, and start a task run from Claude.",
+  "author": { "name": "nTra", "url": "https://ntra.ai" },
+  "homepage": "https://ntra.ai",
+  "license": "MIT",
+  "documentationUrl": "https://studio.ntra.ai/help/integrations/claude-connector",
+  "supportUrl": "https://ntra.ai/contact",
+  "privacyPolicyUrl": "https://ntra.ai/privacy",
+  "termsOfServiceUrl": "https://ntra.ai/terms"
+}

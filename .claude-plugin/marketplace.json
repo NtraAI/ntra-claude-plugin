@@ -1,0 +1,12 @@
+{
+  "name": "ntra",
+  "owner": { "name": "nTra", "url": "https://ntra.ai" },
+  "description": "The nTra plugin for Claude.",
+  "plugins": [
+    {
+      "name": "ntra",
+      "source": "./",
+      "description": "See your nTra projects, tasks and designs, ask your project's knowledge base, and start a task run from Claude."
+    }
+  ]
+}

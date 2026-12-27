@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "nTra": { "type": "http", "url": "https://studio.ntra.ai/api/mcp/directory" }
+  }
+}
