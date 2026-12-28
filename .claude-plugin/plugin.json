@@ -1,7 +1,7 @@
 {
   "name": "ntra",
   "displayName": "nTra",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "See your nTra projects, tasks and designs, ask your project's knowledge base, and start a task run from Claude.",
   "author": { "name": "nTra", "url": "https://ntra.ai" },
   "homepage": "https://ntra.ai",
