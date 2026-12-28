@@ -6,7 +6,7 @@
     {
       "name": "ntra",
       "source": "./",
-      "description": "See your nTra projects, tasks and designs, ask your project's knowledge base, and start a task run from Claude."
+      "description": "See your nTra projects, tasks and designs, add tasks, ask your project's knowledge base, and start a task run from Claude."
     }
   ]
 }

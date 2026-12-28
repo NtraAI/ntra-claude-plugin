@@ -18,7 +18,9 @@ nTra account with a plan, and a project made at
 
 - Which tasks are ready in my project Time Off?
 - Why does the leave approval screen exist, and what depends on it?
-- Run nTra task TASK-12. Then: how is that run going?
+- Add a task to Time Off: export the leave report as CSV.
+- Which flows can I use? Run nTra task TASK-12 with the quick-fix flow. Then: how
+  is that run going?
 
 ## Where a run works, and who pays
 
@@ -35,8 +37,8 @@ Either way the result is a pull request for you to review.
 
 Most tools only read. These tools change, send or delete something in your name:
 
-- **Tasks:** move a task to in progress, review or blocked, or close it with a
-  reason. Link design screens to a task, or take them off.
+- **Tasks:** add a task to the board. Move one to in progress, review or blocked,
+  or close it with a reason. Link design screens to a task, or take them off.
 - **Designs:** add, edit, move and **delete** parts of a canvas. Each change is
   saved at once and takes away the design's approval until you approve it again.
 - **Project memory:** save a note. Everyone with access to the project can find it.
